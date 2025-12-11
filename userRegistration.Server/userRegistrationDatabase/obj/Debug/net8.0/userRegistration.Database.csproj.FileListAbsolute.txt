@@ -1,0 +1,14 @@
+C:\Users\stoja\Projects\userRegistration\userRegistration.Server\userRegistrationDatabase\bin\Debug\net8.0\userRegistration.Database.deps.json
+C:\Users\stoja\Projects\userRegistration\userRegistration.Server\userRegistrationDatabase\bin\Debug\net8.0\userRegistration.Database.dll
+C:\Users\stoja\Projects\userRegistration\userRegistration.Server\userRegistrationDatabase\bin\Debug\net8.0\userRegistration.Database.pdb
+C:\Users\stoja\Projects\userRegistration\userRegistration.Server\userRegistrationDatabase\obj\Debug\net8.0\userRegistration.Database.csproj.AssemblyReference.cache
+C:\Users\stoja\Projects\userRegistration\userRegistration.Server\userRegistrationDatabase\obj\Debug\net8.0\userRegistration.Database.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\stoja\Projects\userRegistration\userRegistration.Server\userRegistrationDatabase\obj\Debug\net8.0\userRegistration.Database.AssemblyInfoInputs.cache
+C:\Users\stoja\Projects\userRegistration\userRegistration.Server\userRegistrationDatabase\obj\Debug\net8.0\userRegistration.Database.AssemblyInfo.cs
+C:\Users\stoja\Projects\userRegistration\userRegistration.Server\userRegistrationDatabase\obj\Debug\net8.0\userRegistration.Database.csproj.CoreCompileInputs.cache
+C:\Users\stoja\Projects\userRegistration\userRegistration.Server\userRegistrationDatabase\obj\Debug\net8.0\userRegistration.Database.dll
+C:\Users\stoja\Projects\userRegistration\userRegistration.Server\userRegistrationDatabase\obj\Debug\net8.0\refint\userRegistration.Database.dll
+C:\Users\stoja\Projects\userRegistration\userRegistration.Server\userRegistrationDatabase\obj\Debug\net8.0\userRegistration.Database.pdb
+C:\Users\stoja\Projects\userRegistration\userRegistration.Server\userRegistrationDatabase\obj\Debug\net8.0\ref\userRegistration.Database.dll
+C:\Users\stoja\Projects\userRegistration\userRegistration.Server\userRegistrationDatabase\bin\Debug\net8.0\userRegistration.Database.runtimeconfig.json
+C:\Users\stoja\Projects\userRegistration\userRegistration.Server\userRegistrationDatabase\obj\Debug\net8.0\userRegistration.Database.genruntimeconfig.cache

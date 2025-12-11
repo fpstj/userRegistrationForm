@@ -1,0 +1,15 @@
+C:\Users\stoja\Projects\userRegistration\userRegistration.Server\userRegistrationDataService\bin\Debug\net8.0\userRegistrationDataService.deps.json
+C:\Users\stoja\Projects\userRegistration\userRegistration.Server\userRegistrationDataService\bin\Debug\net8.0\userRegistrationDataService.dll
+C:\Users\stoja\Projects\userRegistration\userRegistration.Server\userRegistrationDataService\bin\Debug\net8.0\userRegistrationDataService.pdb
+C:\Users\stoja\Projects\userRegistration\userRegistration.Server\userRegistrationDataService\obj\Debug\net8.0\userRegistrationDataService.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\stoja\Projects\userRegistration\userRegistration.Server\userRegistrationDataService\obj\Debug\net8.0\userRegistrationDataService.AssemblyInfoInputs.cache
+C:\Users\stoja\Projects\userRegistration\userRegistration.Server\userRegistrationDataService\obj\Debug\net8.0\userRegistrationDataService.AssemblyInfo.cs
+C:\Users\stoja\Projects\userRegistration\userRegistration.Server\userRegistrationDataService\obj\Debug\net8.0\userRegistrationDataService.csproj.CoreCompileInputs.cache
+C:\Users\stoja\Projects\userRegistration\userRegistration.Server\userRegistrationDataService\obj\Debug\net8.0\userRegistrationDataService.dll
+C:\Users\stoja\Projects\userRegistration\userRegistration.Server\userRegistrationDataService\obj\Debug\net8.0\refint\userRegistrationDataService.dll
+C:\Users\stoja\Projects\userRegistration\userRegistration.Server\userRegistrationDataService\obj\Debug\net8.0\userRegistrationDataService.pdb
+C:\Users\stoja\Projects\userRegistration\userRegistration.Server\userRegistrationDataService\obj\Debug\net8.0\ref\userRegistrationDataService.dll
+C:\Users\stoja\Projects\userRegistration\userRegistration.Server\userRegistrationDataService\bin\Debug\net8.0\userRegistration.Database.dll
+C:\Users\stoja\Projects\userRegistration\userRegistration.Server\userRegistrationDataService\bin\Debug\net8.0\userRegistration.Database.pdb
+C:\Users\stoja\Projects\userRegistration\userRegistration.Server\userRegistrationDataService\obj\Debug\net8.0\userRegistrationDataService.csproj.AssemblyReference.cache
+C:\Users\stoja\Projects\userRegistration\userRegistration.Server\userRegistrationDataService\obj\Debug\net8.0\userRegi.4E39267F.Up2Date
